@@ -56,7 +56,7 @@ jobs:
           ./packaging/build.sh
 
       - name: Artefacten uploaden
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: dmtui-packages
           path: dist/*
